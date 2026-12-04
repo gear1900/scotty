@@ -1,0 +1,16 @@
+{
+  "vertrag": 1,
+  "eintrag_id": "11111111-aaaa-4bbb-8ccc-000000000003",
+  "revision": 1,
+  "erzeugt": "2026-03-11T12:41:00+01:00",
+  "art": "essen",
+  "weg": "text",
+  "posten": [
+    {"id": "p1", "name": "Linsencurry mit Reis", "menge": 450, "einheit": "g", "kcal": 600, "eiweiss_g": 22, "kohlenhydrate_g": 80, "fett_g": 17, "ist_getraenk": false, "quelle": "schaetzung"}
+  ],
+  "sicherheit": "niedrig",
+  "beschreibung": "Linsencurry mit Reis",
+  "menge_bestaetigt": false,
+  "modell": "ohne Modell",
+  "sekunden": 1.4
+}

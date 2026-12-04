@@ -1,0 +1,18 @@
+{
+  "vertrag": 1,
+  "eintrag_id": "11111111-aaaa-4bbb-8ccc-000000000001",
+  "revision": 1,
+  "erzeugt": "2026-03-11T07:46:00+01:00",
+  "art": "essen",
+  "weg": "bestandteile",
+  "posten": [
+    {"id": "p1", "name": "Skyr", "menge": 200, "einheit": "g", "kcal": 140, "eiweiss_g": 24, "kohlenhydrate_g": 8, "fett_g": 0.6, "ist_getraenk": false, "quelle": "tabelle"},
+    {"id": "p2", "name": "Haferflocken", "menge": 30, "einheit": "g", "kcal": 112, "eiweiss_g": 4, "kohlenhydrate_g": 19, "fett_g": 2, "ist_getraenk": false, "quelle": "tabelle"},
+    {"id": "p3", "name": "Banane", "menge": 120, "einheit": "g", "kcal": 107, "eiweiss_g": 1.3, "kohlenhydrate_g": 24, "fett_g": 0.4, "ist_getraenk": false, "quelle": "tabelle"}
+  ],
+  "sicherheit": "mittel",
+  "beschreibung": "Skyr, Haferflocken, Banane",
+  "menge_bestaetigt": false,
+  "modell": "ohne Modell",
+  "sekunden": 1.4
+}

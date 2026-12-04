@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>de</string>
+	<key>CFBundleDisplayName</key>
+	<string>Scotty</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>$(PRODUCT_BUNDLE_PACKAGE_TYPE)</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(MARKETING_VERSION)</string>
+	<key>CFBundleVersion</key>
+	<string>$(CURRENT_PROJECT_VERSION)</string>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+	<key>ScottyClaudeClientID</key>
+	<string>$(SCOTTY_CLAUDE_CLIENT_ID)</string>
+	<key>NSAlarmKitUsageDescription</key>
+	<string>Scotty stellt die Wecker, die du in Scotty anlegst, als Systemwecker, damit sie auch im Stumm- und Fokusmodus klingeln. Die Weckzeiten bleiben auf dem iPhone.</string>
+	<key>NSBluetoothAlwaysUsageDescription</key>
+	<string>Scotty verbindet sich per Bluetooth mit deinem Polar Loop und deiner Waage und liest Puls, Schlaf, Schritte, Gewicht und Körperwerte für deine Auswertungen. Die Werte bleiben auf dem iPhone, außer du richtest selbst einen verschlüsselten Tresor ein.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>Scotty fotografiert Essen, Getränke, Trainingsgeräte, die Waage, Laborbefunde und Statusbilder und wertet die Fotos auf dem iPhone aus. Die Fotos bleiben auf dem iPhone, außer du richtest selbst einen verschlüsselten Tresor ein.</string>
+	<key>NSHealthUpdateUsageDescription</key>
+	<string>Nur wenn du unter Ich › Daten und KI „In Apple Health schreiben“ einschaltest, schreibt Scotty deine Mahlzeiten und Getränke (Energie, Eiweiß, Kohlenhydrate, Fett, Koffein, Wasser) sowie Gewicht und Körperfett von deiner Waage und die Schritte vom Band in Apple Health. Änderst oder löschst du einen Eintrag, zieht Health nach.</string>
+	<key>NSHealthShareUsageDescription</key>
+	<string>Scotty liest aus Apple Health Schritte, aktive Energie, Strecke, Schlaf mit Schlafphasen, Puls, Ruhepuls, Herzfrequenzvariabilität, Workouts, Gewicht und Körperfett für deine Auswertungen, auch von einer anderen Uhr wie Amazfit, Garmin oder Apple Watch. Die Werte bleiben auf dem iPhone, außer du richtest selbst einen verschlüsselten Tresor ein.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Scotty merkt sich auf deinen Tipp, wo dein Studio ist, und erkennt daran Fotos aus dem Training. Der Ort bleibt auf dem iPhone.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Scotty hört im Training nur zu, wenn du in den Sätzen auf „Sprechen“ tippst, und trägt so Übung, Gewicht und Wiederholungen ein. Der Ton wird nicht gespeichert.</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>Scotty wandelt, was du im Training sagst, in Übung, Gewicht und Wiederholungen um. Die Erkennung läuft auf dem iPhone, wenn es das unterstützt, sonst über Apples Spracherkennung.</string>
+	<key>NSSupportsLiveActivities</key>
+	<true/>
+	<key>UIApplicationSceneManifest</key>
+	<dict>
+		<key>UIApplicationSupportsMultipleScenes</key>
+		<false/>
+	</dict>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>bluetooth-central</string>
+	</array>
+	<key>UILaunchScreen</key>
+	<dict/>
+	<key>UIRequiredDeviceCapabilities</key>
+	<array>
+		<string>arm64</string>
+	</array>
+	<key>UIStatusBarStyle</key>
+	<string>UIStatusBarStyleDefault</string>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+	</array>
+</dict>
+</plist>

@@ -1,0 +1,21 @@
+{
+  "vertrag": 1,
+  "geaendert": "2026-03-01T07:00:00+01:00",
+  "herkunft": "profil",
+  "kcal_art": "mindestens",
+  "verbrauch_kcal": 2500,
+  "verbrauch_gemessen": false,
+  "trainingstage": [2, 4, 6],
+  "ziele": {"kcal": 2400, "eiweiss_g": 110, "trinken_ml": 2500, "koffein_mg_max": 400},
+  "profil": {
+    "name": "Beispiel Person",
+    "hauptziel": "aufbauen",
+    "nebenziele": ["energie"],
+    "tempo": "normal",
+    "groesse_cm": 180,
+    "gewicht_kg": 72.0,
+    "geburtsjahr": 1990,
+    "geschlecht": "keine_angabe",
+    "eingerichtet": "2026-03-01T07:00:00+01:00"
+  }
+}

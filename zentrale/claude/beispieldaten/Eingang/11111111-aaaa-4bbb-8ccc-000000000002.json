@@ -1,0 +1,14 @@
+{
+  "vertrag": 1,
+  "id": "11111111-aaaa-4bbb-8ccc-000000000002",
+  "revision": 1,
+  "aufgenommen": "2026-03-11T10:10:00+01:00",
+  "geaendert": "2026-03-11T10:10:00+01:00",
+  "foto": null,
+  "art_vermutung": "getraenk",
+  "art_quelle": "geraet",
+  "notiz": "Latte Macchiato mit Hafermilch, ca. 300 ml",
+  "im_studio": false,
+  "training": null,
+  "geloescht": false
+}

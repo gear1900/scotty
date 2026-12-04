@@ -1,0 +1,16 @@
+{
+  "vertrag": 1,
+  "eintrag_id": "11111111-aaaa-4bbb-8ccc-000000000002",
+  "revision": 1,
+  "erzeugt": "2026-03-11T10:11:00+01:00",
+  "art": "getraenk",
+  "weg": "text",
+  "posten": [
+    {"id": "p1", "name": "Latte Macchiato", "menge": 300, "einheit": "ml", "kcal": 150, "eiweiss_g": 8, "kohlenhydrate_g": 14, "fett_g": 7, "koffein_mg": 65, "ist_getraenk": true, "quelle": "schaetzung"}
+  ],
+  "sicherheit": "niedrig",
+  "beschreibung": "Latte Macchiato",
+  "menge_bestaetigt": false,
+  "modell": "ohne Modell",
+  "sekunden": 1.4
+}

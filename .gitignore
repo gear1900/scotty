@@ -1,0 +1,13 @@
+lokal.xcconfig
+.DS_Store
+DerivedData/
+build/
+*.xcodeproj
+xcuserdata/
+.build/
+
+# Prüfstand: private Testfotos und ihre Liste
+app/Pruefstand/Faelle/
+
+# Python-Zwischendateien
+__pycache__/

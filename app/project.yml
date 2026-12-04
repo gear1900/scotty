@@ -1,0 +1,219 @@
+name: Scotty
+options:
+  bundleIdPrefix: de.jopfattheicher
+  deploymentTarget:
+    iOS: "27.0"
+    watchOS: "11.0"
+  createIntermediateGroups: true
+  developmentLanguage: de
+# Polar Loop direkt per Bluetooth (ohne Polar-App): Polars offenes SDK, async/await, Swift-5-Modus.
+packages:
+  # Claude für die Kontrolle jedes Essensfotos (Anthropic, Apache 2.0). Läuft über Apples Foundation Models und meldet
+  # sich per App Attest an: kein API-Schlüssel in der App, kein eigener Server. Braucht iOS 27.
+  ClaudeForFoundationModels:
+    url: https://github.com/anthropics/ClaudeForFoundationModels.git
+    exactVersion: 0.2.3
+  PolarBleSdk:
+    url: https://github.com/polarofficial/polar-ble-sdk.git
+    exactVersion: 8.6.0
+configFiles:
+  Debug: Konfiguration/Basis.xcconfig
+  Release: Konfiguration/Basis.xcconfig
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    SWIFT_STRICT_CONCURRENCY: complete
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+# Datenschutz-Manifeste: `Scotty/`, `Steuerung/` und `Sperrkamera/` haben je eine `PrivacyInfo.xcprivacy`. XcodeGen
+# nimmt sie über den Quellordner als Ressource auf; sie landen im jeweiligen Bündel (geprüft im Build, Stufe 3).
+targets:
+  Scotty:
+    type: application
+    platform: iOS
+    sources:
+      - path: Scotty
+      - path: Kern
+      - path: Geteilt
+      - path: GeteiltWidgets
+      - path: GeteiltUhr
+    dependencies:
+      - target: ScottySteuerung
+      # Apple-Watch-App: wird in der iPhone-App ausgeliefert (Watch/ScottyWatch.app), auch über TestFlight.
+      - target: ScottyWatch
+      - target: ScottySperrkamera
+      - package: PolarBleSdk
+      - package: ClaudeForFoundationModels
+    # Release scheitert, solange `Kern/Adressen.swift` noch eine Platzhalter-Adresse (Domain `.invalid`) enthält.
+    # Debug und Tests laufen weiter.
+    preBuildScripts:
+      - name: Platzhalter-Adressen prüfen
+        basedOnDependencyAnalysis: false
+        inputFiles:
+          - $(SRCROOT)/Kern/Adressen.swift
+        script: |
+          # TestFlight-Builds dürfen Platzhalter haben (`PLATZHALTER_ERLAUBT=YES` beim Archivieren), der Store nicht.
+          if [ "$CONFIGURATION" = "Release" ] && [ "${PLATZHALTER_ERLAUBT:-NO}" != "YES" ] && grep -nE '^[[:space:]]*public static let .*\.invalid' "$SRCROOT/Kern/Adressen.swift"; then
+            echo "error: Kern/Adressen.swift enthält noch Platzhalter-Adressen (.invalid). Vor dem Einreichen Datenschutz, Support und Support-Mail eintragen."
+            exit 1
+          fi
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: de.jopfattheicher.scotty
+        SWIFT_ACTIVE_COMPILATION_CONDITIONS: "$(inherited) SCOTTY_APP"
+        PRODUCT_NAME: Scotty
+        INFOPLIST_FILE: Scotty/Info.plist
+        CODE_SIGN_ENTITLEMENTS: Scotty/Scotty.entitlements
+        TARGETED_DEVICE_FAMILY: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        CODE_SIGN_STYLE: Automatic
+        SUPPORTS_MACCATALYST: NO
+        SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD: NO
+        SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD: NO
+  # Apple-Watch-App: Plan des Tages vom iPhone, Krafttraining als echtes Workout (Health, Ringe), Sätze mit der
+  # Krone, Pause mit Countdown; die Sätze gehen per WatchConnectivity ans iPhone. Teilt mit dem iPhone nur
+  # `GeteiltUhr` (Nachrichtenformat). Bundle-ID muss mit `de.jopfattheicher.scotty` beginnen: Scotty überspringt
+  # beim Lesen von Health-Workouts die eigenen (sonst doppelt).
+  ScottyWatch:
+    type: application
+    platform: watchOS
+    sources:
+      - path: ScottyWatch
+      - path: GeteiltUhr
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: de.jopfattheicher.scotty.watchkitapp
+        SCOTTY_IPHONE_BUNDLE_ID: de.jopfattheicher.scotty
+        PRODUCT_NAME: ScottyWatch
+        INFOPLIST_FILE: ScottyWatch/Info.plist
+        CODE_SIGN_ENTITLEMENTS: ScottyWatch/ScottyWatch.entitlements
+        TARGETED_DEVICE_FAMILY: "4"
+        WATCHOS_DEPLOYMENT_TARGET: "11.0"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        CODE_SIGN_STYLE: Automatic
+        SKIP_INSTALL: YES
+  # Control „Scotty-Kamera“ (WidgetKit) für Kamerataste, Kontrollzentrum, Sperrbildschirm, Aktionstaste.
+  ScottySteuerung:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: Steuerung
+      - path: Geteilt/KameraTasteIntent.swift
+      - path: GeteiltWidgets
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: de.jopfattheicher.scotty.steuerung
+        PRODUCT_NAME: ScottySteuerung
+        INFOPLIST_FILE: Steuerung/Info.plist
+        CODE_SIGN_ENTITLEMENTS: Steuerung/ScottySteuerung.entitlements
+        TARGETED_DEVICE_FAMILY: "1"
+        CODE_SIGN_STYLE: Automatic
+        SKIP_INSTALL: YES
+  # Sperrbildschirm-Kamera (LockedCameraCapture, ExtensionKit).
+  ScottySperrkamera:
+    type: extensionkit-extension
+    platform: iOS
+    sources:
+      - path: Sperrkamera
+      - path: Geteilt
+      - path: Scotty/Kamera/KameraSitzung.swift
+      - path: Scotty/Kamera/SucherVorschau.swift
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: de.jopfattheicher.scotty.sperrkamera
+        PRODUCT_NAME: ScottySperrkamera
+        INFOPLIST_FILE: Sperrkamera/Info.plist
+        TARGETED_DEVICE_FAMILY: "1"
+        CODE_SIGN_STYLE: Automatic
+        SKIP_INSTALL: YES
+  # Prüfstand: eigene Test-App für die Essens-Erkennung (Knöpfe je Schritt, Live-Mitschrift, Läufe als Dateien).
+  # Nutzt denselben Kern wie Scotty, rührt aber weder die Scotty-App noch deren Daten an. Testfotos: `Pruefstand/Faelle`
+  # (privat, nicht im Git; `werkzeuge/pruefstand-faelle.py` packt sie ein).
+  ScottyPruefstand:
+    type: application
+    platform: iOS
+    sources:
+      - path: Pruefstand
+        excludes:
+          - "Faelle"
+      - path: Pruefstand/Faelle
+        type: folder
+        optional: true
+      - path: Kern
+      - path: Geteilt
+      - path: GeteiltWidgets
+    dependencies:
+      - package: PolarBleSdk
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: de.jopfattheicher.scotty.pruefstand
+        PRODUCT_NAME: Pruefstand
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: Prüfstand
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UIFileSharingEnabled: YES
+        INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        TARGETED_DEVICE_FAMILY: "1"
+        CODE_SIGN_STYLE: Automatic
+        SUPPORTS_MACCATALYST: NO
+        SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD: NO
+        SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD: NO
+  ScottyTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: Tests
+    dependencies:
+      - target: Scotty
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: de.jopfattheicher.scotty.tests
+        GENERATE_INFOPLIST_FILE: YES
+        TARGETED_DEVICE_FAMILY: "1"
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/Scotty.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Scotty"
+        BUNDLE_LOADER: "$(TEST_HOST)"
+  # Fünf Abläufe durch die echte Oberfläche (Stufe 2 des Aufräumplans). Starten die App im Demo-Modus: eigener Ordner,
+  # echte Daten bleiben unberührt.
+  ScottyUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: UITests
+    dependencies:
+      - target: Scotty
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: de.jopfattheicher.scotty.uitests
+        GENERATE_INFOPLIST_FILE: YES
+        TARGETED_DEVICE_FAMILY: "1"
+        TEST_TARGET_NAME: Scotty
+schemes:
+  Scotty:
+    build:
+      targets:
+        Scotty: all
+        ScottyTests: [test]
+        ScottyUITests: [test]
+    test:
+      targets:
+        - ScottyTests
+        - ScottyUITests
+      gatherCoverageData: true
+      coverageTargets:
+        - Scotty
+      # Tests rechnen in Berlin, und die Uhr des Kerns (`Zeitgeber`) beginnt fest am 30.11.2026 um 14:30. Der
+      # Mitternachtslauf (`werkzeuge/pruefen.sh --mitternacht`) setzt sie mit TEST_RUNNER_SCOTTY_JETZT um.
+      environmentVariables:
+        TZ: Europe/Berlin
+        SCOTTY_JETZT: "2026-11-30T14:30:00"
+    run:
+      config: Debug
+  ScottyPruefstand:
+    build:
+      targets:
+        ScottyPruefstand: all
+    run:
+      config: Debug

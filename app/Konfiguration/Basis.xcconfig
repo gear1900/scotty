@@ -1,0 +1,14 @@
+// Gemeinsame Einstellungen für App und Tests.
+// Team-ID und Claude-Kennung stehen nur in lokal.xcconfig (nicht im Repo). Fehlt die Datei, baut der Simulator
+// trotzdem, und Claude ist in der App aus (siehe README, „Claude einrichten“).
+
+// Kennung der App-Integration in der Claude Console (clid_…), landet in der Info.plist (ScottyClaudeClientID).
+// Leer = Claude aus. Eigene Kennung in lokal.xcconfig: SCOTTY_CLAUDE_CLIENT_ID = clid_…
+SCOTTY_CLAUDE_CLIENT_ID =
+#include? "lokal.xcconfig"
+
+IPHONEOS_DEPLOYMENT_TARGET = 27.0
+MARKETING_VERSION = 1.0
+CURRENT_PROJECT_VERSION = 1
+SWIFT_VERSION = 6.0
+SWIFT_STRICT_CONCURRENCY = complete

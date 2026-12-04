@@ -1,0 +1,39 @@
+{
+  "vertrag": 1,
+  "erzeugt": "2026-03-11T18:30:00+01:00",
+  "quelle": "Claude",
+  "scotty_notiz": "Heute bisher 760 kcal und 54 g Eiweiß erfasst, der Abend hat noch Platz für eine eiweißreiche Mahlzeit.",
+  "datum": "2026-03-11",
+  "eintraege": [
+    {
+      "eintrag_id": "11111111-aaaa-4bbb-8ccc-000000000001",
+      "revision": 1,
+      "art": "essen",
+      "ergebnis": "Skyr mit Haferflocken und Banane · 330 kcal · Quelle: Produktliste, Mengen aus deiner Angabe",
+      "posten": [
+        {"id": "c1", "name": "Skyr natur", "menge": 200, "einheit": "g", "kcal": 126, "eiweiss_g": 22, "kohlenhydrate_g": 8, "fett_g": 0.4, "ist_getraenk": false, "quelle": "produktliste"},
+        {"id": "c2", "name": "Haferflocken", "menge": 30, "einheit": "g", "kcal": 111, "eiweiss_g": 4, "kohlenhydrate_g": 19, "fett_g": 2, "ist_getraenk": false, "quelle": "etikett"},
+        {"id": "c3", "name": "Banane", "menge": 100, "einheit": "g", "kcal": 90, "eiweiss_g": 1, "kohlenhydrate_g": 20, "fett_g": 0.3, "ist_getraenk": false, "quelle": "schaetzung"}
+      ]
+    },
+    {
+      "eintrag_id": "11111111-aaaa-4bbb-8ccc-000000000002",
+      "revision": 1,
+      "art": "getraenk",
+      "ergebnis": "Latte Macchiato mit Hafermilch · 130 kcal · Quelle: geschätzt",
+      "posten": [
+        {"id": "c1", "name": "Latte Macchiato mit Hafermilch", "menge": 300, "einheit": "ml", "kcal": 130, "eiweiss_g": 3, "kohlenhydrate_g": 17, "fett_g": 5.5, "koffein_mg": 65, "ist_getraenk": true, "quelle": "schaetzung"}
+      ]
+    },
+    {
+      "eintrag_id": "11111111-aaaa-4bbb-8ccc-000000000003",
+      "revision": 1,
+      "art": "essen",
+      "ergebnis": "Linsencurry mit Reis · 525 kcal · Quelle: Menge geschätzt, Nährwerte geschätzt",
+      "posten": [
+        {"id": "c1", "name": "Linsencurry", "menge": 300, "einheit": "g", "kcal": 330, "eiweiss_g": 16, "kohlenhydrate_g": 45, "fett_g": 9, "ist_getraenk": false, "quelle": "schaetzung"},
+        {"id": "c2", "name": "Reis gegart", "menge": 150, "einheit": "g", "kcal": 195, "eiweiss_g": 4, "kohlenhydrate_g": 42, "fett_g": 0.4, "ist_getraenk": false, "quelle": "tabelle"}
+      ]
+    }
+  ]
+}

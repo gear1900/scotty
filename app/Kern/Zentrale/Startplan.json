@@ -1,0 +1,1851 @@
+{
+ "version": 1,
+ "_hinweis": "Startplan der App: allgemeiner Übungskatalog mit Vorbelegung, keine persönliche Empfehlung. Ohne Wochenplan: Neue Nutzer starten ohne Trainingstage und legen sie selbst fest. Gleiches Format wie plan.json.",
+ "supplements": [],
+ "scotty_notiz": null,
+ "training": {
+  "standard_saetze": 3,
+  "steigerung_kg": 2.5,
+  "wochenplan": {}
+ },
+ "uebungen_katalog": {
+  "Bankdrücken": {
+   "muskelgruppe": "Brust",
+   "synonyme": [
+    "Bankdruecken",
+    "Bankdrücken Langhantel",
+    "Bench Press",
+    "Flachbank"
+   ],
+   "geraet": "langhantel",
+   "schritt_kg": 2.5,
+   "muskeln": {
+    "haupt": [
+     "brust",
+     "schulter_vorn"
+    ],
+    "neben": [
+     "trizeps"
+    ]
+   },
+   "tipps": [
+    "Schulterblätter nach hinten unten ziehen und auf der Bank lassen.",
+    "Füße fest auf den Boden, Po bleibt auf der Bank.",
+    "Stange kontrolliert zur unteren Brust senken, Ellbogen etwa 45 bis 70 Grad vom Körper."
+   ],
+   "fehler": [
+    "Stange von der Brust abprallen lassen.",
+    "Po hebt beim Drücken von der Bank ab.",
+    "Ellbogen im rechten Winkel nach außen stellen."
+   ],
+   "film": "bankdruecken"
+  },
+  "Schrägbankdrücken Kurzhantel": {
+   "muskelgruppe": "Brust",
+   "synonyme": [
+    "Schrägbankdrücken",
+    "Schrägbank",
+    "Incline Dumbbell Press",
+    "Schrägbankdrücken KH"
+   ],
+   "geraet": "kurzhantel",
+   "schritt_kg": 2.5,
+   "muskeln": {
+    "haupt": [
+     "brust",
+     "schulter_vorn"
+    ],
+    "neben": [
+     "trizeps"
+    ]
+   },
+   "tipps": [
+    "Bank auf etwa 30 Grad stellen; steiler übernimmt die Schulter.",
+    "Schulterblätter nach hinten unten ziehen und auf der Bank lassen.",
+    "Hanteln neben der oberen Brust tief senken, dann leicht zueinander nach oben drücken."
+   ],
+   "fehler": [
+    "Bank zu steil stellen.",
+    "Hohlkreuz machen, bis daraus Flachbankdrücken wird.",
+    "Hanteln oben zusammenschlagen."
+   ]
+  },
+  "Brustpresse": {
+   "muskelgruppe": "Brust",
+   "synonyme": [
+    "Chest Press",
+    "Brustpresse Maschine"
+   ],
+   "geraet": "maschine",
+   "schritt_kg": 7,
+   "muskeln": {
+    "haupt": [
+     "brust",
+     "schulter_vorn"
+    ],
+    "neben": [
+     "trizeps"
+    ]
+   },
+   "tipps": [
+    "Sitz so einstellen, dass die Griffe auf Höhe der mittleren Brust liegen.",
+    "Schulterblätter am Polster lassen, Brust raus.",
+    "Arme fast ganz strecken, langsam zurück."
+   ],
+   "fehler": [
+    "Schultern beim Drücken nach vorn schieben.",
+    "Gewichte hinten absetzen und abprallen lassen.",
+    "Sitz zu tief: Griffe auf Schulterhöhe."
+   ]
+  },
+  "Butterfly": {
+   "muskelgruppe": "Brust",
+   "synonyme": [
+    "Butterfly Maschine",
+    "Pec Deck",
+    "Fliegende"
+   ],
+   "geraet": "maschine",
+   "schritt_kg": 7,
+   "muskeln": {
+    "haupt": [
+     "brust"
+    ],
+    "neben": [
+     "schulter_vorn"
+    ]
+   },
+   "tipps": [
+    "Sitz so einstellen, dass die Oberarme waagerecht stehen.",
+    "Schulterblätter am Polster lassen, Brust raus.",
+    "Arme leicht gebeugt in einem Bogen zusammenführen, vorn kurz halten."
+   ],
+   "fehler": [
+    "Schultern nach vorn rollen.",
+    "Zu weit nach hinten öffnen, die Schulter wird überdehnt.",
+    "Aus den Armen drücken statt aus der Brust zusammenführen."
+   ]
+  },
+  "Dips": {
+   "muskelgruppe": "Brust",
+   "synonyme": [
+    "Barrendips",
+    "Dip"
+   ],
+   "geraet": "koerper",
+   "schritt_kg": 0,
+   "muskeln": {
+    "haupt": [
+     "brust",
+     "schulter_vorn",
+     "trizeps"
+    ],
+    "neben": []
+   },
+   "tipps": [
+    "Oberkörper leicht nach vorn neigen, dann arbeitet die Brust mehr.",
+    "Schultern unten halten, nicht zu den Ohren ziehen.",
+    "Senken, bis die Oberarme etwa waagerecht sind, dann ganz hochdrücken."
+   ],
+   "fehler": [
+    "Zu tief absacken, das belastet die Schulter.",
+    "Schultern hochziehen.",
+    "Mit den Beinen Schwung holen."
+   ]
+  },
+  "Beinheben hängend": {
+   "muskelgruppe": "Bauch",
+   "synonyme": [
+    "Hängendes Beinheben",
+    "Hanging Leg Raise",
+    "Beinheben"
+   ],
+   "geraet": "koerper",
+   "schritt_kg": 0,
+   "muskeln": {
+    "haupt": [
+     "bauch"
+    ],
+    "neben": [],
+    "hinweis": "Die Hüftbeuger arbeiten stark mit; sie sind in der Figur nicht eingezeichnet."
+   },
+   "tipps": [
+    "Schulterblätter aktiv nach unten ziehen, nicht in den Schultern hängen.",
+    "Becken am Ende einrollen: Erst das bringt den Bauch voll ins Spiel.",
+    "Langsam ablassen, ohne zu pendeln."
+   ],
+   "fehler": [
+    "Schwung holen und pendeln.",
+    "Beine nur aus der Hüfte heben, ohne das Becken einzurollen.",
+    "Beine fallen lassen."
+   ]
+  },
+  "Crunches": {
+   "muskelgruppe": "Bauch",
+   "synonyme": [
+    "Crunch"
+   ],
+   "geraet": "koerper",
+   "schritt_kg": 0,
+   "muskeln": {
+    "haupt": [
+     "bauch"
+    ],
+    "neben": []
+   },
+   "tipps": [
+    "Lendenwirbel bleiben am Boden, nur Schultern und oberer Rücken heben ab.",
+    "Kinn leicht zur Brust, Blick schräg nach oben.",
+    "Oben kurz halten und ausatmen."
+   ],
+   "fehler": [
+    "Am Kopf ziehen.",
+    "Mit Schwung hochkommen.",
+    "Ganz aufsetzen: Dann arbeiten die Hüftbeuger."
+   ]
+  },
+  "Kniebeugen": {
+   "muskelgruppe": "Beine",
+   "synonyme": [
+    "Kniebeuge",
+    "Squat",
+    "Squats"
+   ],
+   "geraet": "langhantel",
+   "schritt_kg": 2.5,
+   "muskeln": {
+    "haupt": [
+     "quadrizeps",
+     "gesaess",
+     "adduktoren",
+     "unterer_ruecken"
+    ],
+    "neben": [
+     "waden"
+    ]
+   },
+   "tipps": [
+    "Füße etwa schulterbreit, Fußspitzen leicht nach außen.",
+    "Rumpf anspannen, Rücken bleibt gerade, Brust raus.",
+    "Knie zeigen in Richtung der Fußspitzen, mindestens bis die Oberschenkel waagerecht sind.",
+    "Das Gewicht bleibt über dem Mittelfuß, die Fersen am Boden."
+   ],
+   "fehler": [
+    "Knie fallen nach innen.",
+    "Fersen heben ab.",
+    "Runder unterer Rücken am tiefsten Punkt.",
+    "Nur das obere Viertel beugen."
+   ],
+   "film": "kniebeuge"
+  },
+  "Beinpresse": {
+   "muskelgruppe": "Beine",
+   "synonyme": [
+    "Leg Press",
+    "Beinpresse 45°"
+   ],
+   "geraet": "maschine",
+   "schritt_kg": 10,
+   "muskeln": {
+    "haupt": [
+     "quadrizeps",
+     "gesaess",
+     "adduktoren"
+    ],
+    "neben": [
+     "beinbeuger"
+    ]
+   },
+   "tipps": [
+    "Po und unterer Rücken bleiben am Polster.",
+    "Füße schulterbreit, Knie zeigen in Richtung der Fußspitzen.",
+    "So tief senken, wie das Becken liegen bleibt; Knie oben nicht hart durchdrücken."
+   ],
+   "fehler": [
+    "Po rollt unten vom Polster ab.",
+    "Knie fallen nach innen.",
+    "Knie oben durchschlagen.",
+    "Viel Gewicht, aber nur wenige Zentimeter Weg."
+   ]
+  },
+  "Rumänisches Kreuzheben": {
+   "muskelgruppe": "Beine",
+   "synonyme": [
+    "RDL",
+    "Romanian Deadlift",
+    "Kreuzheben gestreckt"
+   ],
+   "geraet": "langhantel",
+   "schritt_kg": 2.5,
+   "muskeln": {
+    "haupt": [
+     "gesaess",
+     "unterer_ruecken",
+     "beinbeuger"
+    ],
+    "neben": [
+     "adduktoren",
+     "oberer_ruecken",
+     "unterarme"
+    ]
+   },
+   "tipps": [
+    "Knie leicht gebeugt und in dieser Stellung lassen, Hüfte weit nach hinten schieben.",
+    "Rücken gerade, Stange dicht an den Beinen führen.",
+    "Nur so tief, wie der Rücken gerade bleibt; die Dehnung hinten im Oberschenkel zeigt das Ende.",
+    "Hochkommen, indem die Hüfte nach vorn geht."
+   ],
+   "fehler": [
+    "Runder Rücken.",
+    "Knie beugen wie bei der Kniebeuge.",
+    "Stange weit vom Körper weg führen.",
+    "Oben ins Hohlkreuz lehnen."
+   ]
+  },
+  "Beinstrecker": {
+   "muskelgruppe": "Beine",
+   "synonyme": [
+    "Leg Extension"
+   ],
+   "geraet": "maschine",
+   "schritt_kg": 7,
+   "muskeln": {
+    "haupt": [
+     "quadrizeps"
+    ],
+    "neben": []
+   },
+   "tipps": [
+    "Polster knapp über dem Fußgelenk, Kniegelenk auf Höhe der Drehachse.",
+    "Po und Rücken am Polster, an den Griffen festhalten.",
+    "Ganz strecken, kurz halten, langsam ablassen."
+   ],
+   "fehler": [
+    "Mit Schwung hochschleudern.",
+    "Po hebt vom Sitz ab.",
+    "Gewicht fallen lassen."
+   ]
+  },
+  "Beinbeuger": {
+   "muskelgruppe": "Beine",
+   "synonyme": [
+    "Leg Curl",
+    "Beinbeuger liegend",
+    "Beinbeuger sitzend"
+   ],
+   "geraet": "maschine",
+   "schritt_kg": 7,
+   "muskeln": {
+    "haupt": [
+     "beinbeuger"
+    ],
+    "neben": []
+   },
+   "tipps": [
+    "Kniegelenk auf Höhe der Drehachse, Polster knapp über der Ferse.",
+    "Hüfte bleibt am Polster.",
+    "Ganz beugen, kurz halten, langsam strecken."
+   ],
+   "fehler": [
+    "Hüfte hebt ab und hilft mit.",
+    "Mit Schwung arbeiten.",
+    "Nur die halbe Bewegung machen."
+   ]
+  },
+  "Wadenheben": {
+   "muskelgruppe": "Beine",
+   "synonyme": [
+    "Calf Raise",
+    "Wadenmaschine",
+    "Wadenheben stehend"
+   ],
+   "geraet": "maschine",
+   "schritt_kg": 7,
+   "muskeln": {
+    "haupt": [
+     "waden"
+    ],
+    "neben": []
+   },
+   "tipps": [
+    "Fußballen auf die Kante, Fersen frei.",
+    "Tief in die Dehnung senken, dann so hoch wie möglich drücken.",
+    "Oben kurz halten, Knie fast gestreckt lassen."
+   ],
+   "fehler": [
+    "Wippen ohne Halt oben und unten.",
+    "Nur kleine Bewegungen machen.",
+    "Aus den Knien mitschieben."
+   ]
+  },
+  "Klimmzüge": {
+   "muskelgruppe": "Rücken",
+   "synonyme": [
+    "Klimmzug",
+    "Pull-up",
+    "Pull-ups",
+    "Klimmzuege",
+    "Chin-ups"
+   ],
+   "geraet": "koerper",
+   "schritt_kg": 0,
+   "muskeln": {
+    "haupt": [
+     "lat"
+    ],
+    "neben": [
+     "bizeps",
+     "armbeuger",
+     "schulter_hinten",
+     "unterarme",
+     "oberer_ruecken"
+    ]
+   },
+   "tipps": [
+    "Aus dem Hang zuerst die Schulterblätter nach unten ziehen.",
+    "Brust zur Stange, Ellbogen Richtung Hüfte.",
+    "Kinn über die Stange, langsam bis in den gestreckten Arm ablassen."
+   ],
+   "fehler": [
+    "Mit Schwung und Beinen hochpendeln.",
+    "Nur halb ablassen.",
+    "Schultern bleiben an den Ohren."
+   ],
+   "film": "klimmzug"
+  },
+  "Muscle-up": {
+   "muskelgruppe": "Rücken",
+   "synonyme": [
+    "Muscle up",
+    "Muscleup"
+   ],
+   "muskeln": {
+    "haupt": [
+     "brust",
+     "lat",
+     "trizeps"
+    ],
+    "neben": [
+     "bizeps",
+     "armbeuger",
+     "unterarme",
+     "schulter_vorn",
+     "schulter_hinten",
+     "oberer_ruecken"
+    ]
+   },
+   "tipps": [
+    "Erst sichere, hohe Klimmzüge bis zur Brust und saubere Dips aufbauen.",
+    "Explosiv ziehen, Stange Richtung Bauchnabel.",
+    "Am höchsten Punkt die Brust schnell über die Stange bringen, dann hochdrücken."
+   ],
+   "fehler": [
+    "Mit einem Arm zuerst über die Stange gehen (Hühnerflügel).",
+    "Zu früh versuchen, ohne die Kraft dafür.",
+    "Unkontrolliert aus der Stütze fallen lassen."
+   ]
+  },
+  "Latziehen": {
+   "muskelgruppe": "Rücken",
+   "synonyme": [
+    "Lat Pulldown",
+    "Latzug",
+    "Lattzug",
+    "Lat ziehen"
+   ],
+   "geraet": "kabel",
+   "schritt_kg": 7,
+   "muskeln": {
+    "haupt": [
+     "lat"
+    ],
+    "neben": [
+     "bizeps",
+     "armbeuger",
+     "schulter_hinten",
+     "unterarme",
+     "oberer_ruecken"
+    ]
+   },
+   "tipps": [
+    "Oberschenkel fest unter das Polster, Oberkörper leicht nach hinten.",
+    "Zuerst die Schulterblätter nach unten ziehen, dann die Stange zur oberen Brust.",
+    "Ellbogen zeigen nach unten, langsam bis in den gestreckten Arm zurück."
+   ],
+   "fehler": [
+    "Mit dem Oberkörper weit nach hinten schwingen.",
+    "Stange in den Nacken ziehen.",
+    "Oben nicht ganz strecken."
+   ],
+   "film": "latzug"
+  },
+  "Rudern am Kabel": {
+   "muskelgruppe": "Rücken",
+   "synonyme": [
+    "Kabelrudern",
+    "Seated Row",
+    "Rudern sitzend",
+    "Rudermaschine",
+    "Rudern"
+   ],
+   "geraet": "kabel",
+   "schritt_kg": 7,
+   "muskeln": {
+    "haupt": [
+     "lat",
+     "oberer_ruecken",
+     "schulter_hinten"
+    ],
+    "neben": [
+     "bizeps",
+     "armbeuger",
+     "unterarme"
+    ]
+   },
+   "tipps": [
+    "Rücken gerade, Brust raus.",
+    "Zuerst die Schulterblätter zusammenziehen, dann die Arme beugen.",
+    "Griff zum Bauch ziehen, kurz halten, langsam zurück."
+   ],
+   "fehler": [
+    "Oberkörper schwingt weit vor und zurück.",
+    "Runder Rücken.",
+    "Schultern hochziehen."
+   ]
+  },
+  "Rudern Langhantel": {
+   "muskelgruppe": "Rücken",
+   "synonyme": [
+    "Langhantelrudern",
+    "Barbell Row",
+    "vorgebeugtes Rudern"
+   ],
+   "muskeln": {
+    "haupt": [
+     "lat",
+     "oberer_ruecken",
+     "schulter_hinten"
+    ],
+    "neben": [
+     "bizeps",
+     "armbeuger",
+     "unterer_ruecken",
+     "unterarme"
+    ]
+   },
+   "tipps": [
+    "Hüfte nach hinten, Oberkörper weit vorgebeugt, Rücken gerade.",
+    "Stange zum Bauch ziehen, Ellbogen nah am Körper.",
+    "Oberkörper bleibt ruhig, langsam ablassen."
+   ],
+   "fehler": [
+    "Runder Rücken.",
+    "Oberkörper richtet sich bei jeder Wiederholung auf.",
+    "Mit Schwung reißen."
+   ]
+  },
+  "Kreuzheben": {
+   "muskelgruppe": "Rücken",
+   "synonyme": [
+    "Deadlift"
+   ],
+   "geraet": "langhantel",
+   "schritt_kg": 5,
+   "muskeln": {
+    "haupt": [
+     "gesaess",
+     "unterer_ruecken"
+    ],
+    "neben": [
+     "quadrizeps",
+     "beinbeuger",
+     "adduktoren",
+     "oberer_ruecken",
+     "unterarme"
+    ]
+   },
+   "tipps": [
+    "Stange über dem Mittelfuß, Schienbeine an der Stange.",
+    "Rücken gerade, Brust raus, Rumpf fest anspannen.",
+    "Erst mit den Beinen vom Boden drücken, dann die Hüfte strecken; die Stange bleibt am Körper.",
+    "Kontrolliert auf demselben Weg ablegen."
+   ],
+   "fehler": [
+    "Runder Rücken.",
+    "Hüfte schießt zuerst hoch, der Rücken hebt allein.",
+    "Stange weit vom Körper.",
+    "Oben ins Hohlkreuz lehnen."
+   ]
+  },
+  "Bizepscurls Kurzhantel": {
+   "muskelgruppe": "Arme",
+   "synonyme": [
+    "Bizepscurls",
+    "Curls",
+    "Bizeps Curl",
+    "Hammercurls"
+   ],
+   "muskeln": {
+    "haupt": [
+     "bizeps"
+    ],
+    "neben": [
+     "armbeuger",
+     "unterarme"
+    ]
+   },
+   "tipps": [
+    "Ellbogen bleiben dicht am Körper und wandern nicht nach vorn.",
+    "Oberkörper ruhig halten, kein Schwung aus dem Rücken.",
+    "Langsam ablassen und unten fast ganz strecken."
+   ],
+   "fehler": [
+    "Gewicht mit Schwung aus Hüfte und Rücken hochreißen.",
+    "Ellbogen nach vorn schieben, dann übernimmt die Schulter.",
+    "Nur die halbe Bewegung machen."
+   ]
+  },
+  "Trizepsdrücken am Kabel": {
+   "muskelgruppe": "Arme",
+   "synonyme": [
+    "Trizepsdrücken",
+    "Trizeps Kabel",
+    "Pushdown",
+    "Trizeps",
+    "Trizeps Seil"
+   ],
+   "geraet": "kabel",
+   "schritt_kg": 2.25,
+   "muskeln": {
+    "haupt": [
+     "trizeps"
+    ],
+    "neben": []
+   },
+   "tipps": [
+    "Ellbogen am Körper festhalten, nur die Unterarme bewegen sich.",
+    "Ganz durchstrecken, unten kurz halten.",
+    "Langsam zurück, bis die Unterarme etwas über die Waagerechte kommen."
+   ],
+   "fehler": [
+    "Ellbogen wandern nach vorn und hinten.",
+    "Oberkörper drückt von oben mit.",
+    "Zu schwer: nur noch halbe Streckung."
+   ]
+  },
+  "Schulterdrücken": {
+   "muskelgruppe": "Schultern",
+   "synonyme": [
+    "Shoulder Press",
+    "Schulterpresse",
+    "Military Press"
+   ],
+   "muskeln": {
+    "haupt": [
+     "schulter_vorn"
+    ],
+    "neben": [
+     "trizeps",
+     "schulter_seite"
+    ]
+   },
+   "tipps": [
+    "Rumpf anspannen, kein Hohlkreuz.",
+    "Unterarme stehen senkrecht unter dem Gewicht.",
+    "Ganz nach oben drücken, kontrolliert bis etwa Kinnhöhe senken."
+   ],
+   "fehler": [
+    "Ins Hohlkreuz ausweichen.",
+    "Nur das obere Drittel der Bewegung machen.",
+    "Ellbogen weit hinter den Körper ziehen."
+   ]
+  },
+  "Seitheben": {
+   "muskelgruppe": "Schultern",
+   "synonyme": [
+    "Lateral Raise",
+    "Seitheben Kurzhantel"
+   ],
+   "geraet": "kurzhantel",
+   "schritt_kg": 1,
+   "muskeln": {
+    "haupt": [
+     "schulter_seite"
+    ],
+    "neben": [
+     "schulter_vorn"
+    ]
+   },
+   "tipps": [
+    "Arme leicht gebeugt, seitlich bis etwa Schulterhöhe heben.",
+    "Ellbogen führen die Bewegung, Schultern bleiben unten.",
+    "Langsam ablassen, nicht fallen lassen."
+   ],
+   "fehler": [
+    "Schwung aus dem Oberkörper holen.",
+    "Schultern zu den Ohren hochziehen.",
+    "Zu schwer greifen und nur noch halb heben."
+   ]
+  },
+  "Ausfallschritte gehend": {
+   "muskelgruppe": "Beine",
+   "synonyme": [
+    "Walking Lunges",
+    "Lunges",
+    "Ausfallschritte"
+   ],
+   "geraet": "kurzhantel",
+   "schritt_kg": 2.5,
+   "muskeln": {
+    "haupt": [
+     "quadrizeps",
+     "gesaess",
+     "adduktoren"
+    ],
+    "neben": []
+   },
+   "tipps": [
+    "Großer Schritt, Oberkörper bleibt aufrecht.",
+    "Hinteres Knie bis knapp über den Boden senken.",
+    "Über die Ferse des vorderen Fußes hochdrücken."
+   ],
+   "fehler": [
+    "Zu kurzer Schritt: Die Ferse hebt ab.",
+    "Vorderes Knie fällt nach innen.",
+    "Oberkörper kippt nach vorn."
+   ]
+  },
+  "Kniebeugen Maschine": {
+   "muskelgruppe": "Beine",
+   "synonyme": [
+    "Squat Maschine",
+    "Hackenschmidt",
+    "Smith Squat",
+    "Multipresse Kniebeugen",
+    "Hack Squat",
+    "Kniebeuge Maschine",
+    "Kniebeugen-Maschine"
+   ],
+   "geraet": "maschine",
+   "schritt_kg": 5,
+   "muskeln": {
+    "haupt": [
+     "quadrizeps",
+     "gesaess",
+     "adduktoren"
+    ],
+    "neben": []
+   },
+   "tipps": [
+    "Füße so stellen, dass die Fersen in der Tiefe fest aufliegen.",
+    "Rücken und Kopf am Polster lassen.",
+    "Knie zeigen in Richtung der Fußspitzen, tief beugen, ohne unten abzuprallen."
+   ],
+   "fehler": [
+    "Knie fallen nach innen.",
+    "Fersen heben ab.",
+    "Nur das obere Stück beugen."
+   ]
+  },
+  "Wadenheben sitzend": {
+   "muskelgruppe": "Beine",
+   "synonyme": [
+    "Seated Calf Raise",
+    "Wadenmaschine sitzend"
+   ],
+   "geraet": "maschine",
+   "schritt_kg": 5,
+   "muskeln": {
+    "haupt": [
+     "waden"
+    ],
+    "neben": []
+   },
+   "tipps": [
+    "Polster knapp über den Knien, Fußballen auf die Kante.",
+    "Fersen tief senken, dann hoch drücken.",
+    "Oben kurz halten."
+   ],
+   "fehler": [
+    "Wippen ohne Halt.",
+    "Nur kleine Bewegungen machen.",
+    "Mit den Händen am Polster mitziehen."
+   ]
+  },
+  "Sit-ups Bauchbank": {
+   "muskelgruppe": "Bauch",
+   "synonyme": [
+    "Bauchbank",
+    "Sit-ups",
+    "Situps"
+   ],
+   "geraet": "koerper",
+   "schritt_kg": 0,
+   "muskeln": {
+    "haupt": [
+     "bauch"
+    ],
+    "neben": []
+   },
+   "tipps": [
+    "Wirbel für Wirbel aufrollen statt mit geradem Rücken hochklappen.",
+    "Hände an die Schläfen oder vor die Brust, nicht am Kopf ziehen.",
+    "Langsam ablassen, unten nicht ablegen."
+   ],
+   "fehler": [
+    "Mit Schwung hochreißen.",
+    "Am Nacken ziehen.",
+    "Mit geradem Rücken nur aus der Hüfte klappen."
+   ]
+  },
+  "Kabel-Crunches": {
+   "muskelgruppe": "Bauch",
+   "synonyme": [
+    "Cable Crunch",
+    "Bauchmaschine Seil",
+    "Kabelcrunch"
+   ],
+   "geraet": "kabel",
+   "schritt_kg": 2.25,
+   "muskeln": {
+    "haupt": [
+     "bauch"
+    ],
+    "neben": []
+   },
+   "tipps": [
+    "Hüfte bleibt stehen, nur der Oberkörper rollt ein.",
+    "Seil neben dem Kopf festhalten, die Arme ziehen nicht.",
+    "Rücken rund machen, Ellbogen Richtung Knie, langsam zurück."
+   ],
+   "fehler": [
+    "Mit den Armen ziehen.",
+    "Po nach hinten absetzen.",
+    "Mit geradem Rücken nur die Hüfte beugen."
+   ]
+  },
+  "Klimmzüge unterstützt": {
+   "muskelgruppe": "Rücken",
+   "synonyme": [
+    "Klimmzugmaschine",
+    "Assisted Pull-up",
+    "Klimmzüge Maschine",
+    "Klimmzug unterstützt",
+    "Klimmzüge mit Unterstützung"
+   ],
+   "geraet": "maschine_unterstuetzt",
+   "schritt_kg": 4.5,
+   "muskeln": {
+    "haupt": [
+     "lat"
+    ],
+    "neben": [
+     "bizeps",
+     "armbeuger",
+     "schulter_hinten",
+     "unterarme",
+     "oberer_ruecken"
+    ]
+   },
+   "tipps": [
+    "Unterstützung so wählen, dass saubere Wiederholungen über den ganzen Weg gehen.",
+    "Zuerst die Schulterblätter nach unten ziehen, Brust zum Griff.",
+    "Langsam bis in den gestreckten Arm ablassen."
+   ],
+   "fehler": [
+    "Zu viel Unterstützung.",
+    "Nur halb ablassen.",
+    "Vom Polster hochfedern lassen."
+   ]
+  },
+  "Schrägbankdrücken Langhantel": {
+   "muskelgruppe": "Brust",
+   "synonyme": [
+    "Incline Bench Press"
+   ],
+   "geraet": "langhantel",
+   "schritt_kg": 2.5,
+   "muskeln": {
+    "haupt": [
+     "brust",
+     "schulter_vorn"
+    ],
+    "neben": [
+     "trizeps"
+    ]
+   },
+   "tipps": [
+    "Bank auf etwa 30 Grad stellen; steiler übernimmt die Schulter.",
+    "Schulterblätter nach hinten unten ziehen und auf der Bank lassen.",
+    "Stange zur oberen Brust senken, Unterarme bleiben senkrecht."
+   ],
+   "fehler": [
+    "Bank zu steil stellen.",
+    "Stange von der Brust abprallen lassen.",
+    "Po von der Bank heben."
+   ]
+  },
+  "Kurzhantel-Bankdrücken": {
+   "muskelgruppe": "Brust",
+   "synonyme": [
+    "Bankdrücken Kurzhantel",
+    "Dumbbell Press"
+   ],
+   "geraet": "kurzhantel",
+   "schritt_kg": 2,
+   "muskeln": {
+    "haupt": [
+     "brust",
+     "schulter_vorn"
+    ],
+    "neben": [
+     "trizeps"
+    ]
+   },
+   "tipps": [
+    "Schulterblätter nach hinten unten ziehen und auf der Bank lassen.",
+    "Füße fest auf den Boden, Po bleibt auf der Bank.",
+    "Gewicht kontrolliert senken, Ellbogen etwa 45 bis 70 Grad vom Körper."
+   ],
+   "fehler": [
+    "Hanteln oben zusammenschlagen.",
+    "Zu flach senken und den unteren Teil auslassen.",
+    "Handgelenke nach hinten abknicken."
+   ]
+  },
+  "Kabelzug-Fliegende": {
+   "muskelgruppe": "Brust",
+   "synonyme": [
+    "Cable Fly",
+    "Cable Crossover",
+    "Kabel Fliegende"
+   ],
+   "geraet": "kabel",
+   "schritt_kg": 2.25,
+   "muskeln": {
+    "haupt": [
+     "brust"
+    ],
+    "neben": [
+     "schulter_vorn"
+    ]
+   },
+   "tipps": [
+    "Leichter Ausfallschritt, Oberkörper etwas nach vorn.",
+    "Arme leicht gebeugt in einem Bogen vor dem Körper zusammenführen.",
+    "Langsam zurück, bis die Brust gedehnt ist."
+   ],
+   "fehler": [
+    "Aus den Armen drücken statt im Bogen zusammenführen.",
+    "Schultern nach vorn rollen.",
+    "Oberkörper bei jeder Wiederholung mitschwingen."
+   ]
+  },
+  "Dips unterstützt": {
+   "muskelgruppe": "Brust",
+   "synonyme": [
+    "Dip-Maschine",
+    "Assisted Dips"
+   ],
+   "geraet": "maschine_unterstuetzt",
+   "schritt_kg": 4.5,
+   "muskeln": {
+    "haupt": [
+     "brust",
+     "schulter_vorn",
+     "trizeps"
+    ],
+    "neben": []
+   },
+   "tipps": [
+    "Unterstützung so wählen, dass saubere Wiederholungen bis ganz unten gehen.",
+    "Oberkörper leicht nach vorn, Schultern unten halten.",
+    "Senken, bis die Oberarme etwa waagerecht sind, dann ganz hochdrücken."
+   ],
+   "fehler": [
+    "Zu viel Unterstützung: Das Polster macht die Arbeit.",
+    "Schultern hochziehen.",
+    "Nur das obere Stück der Bewegung machen."
+   ]
+  },
+  "Liegestütze": {
+   "muskelgruppe": "Brust",
+   "synonyme": [
+    "Push-ups",
+    "Liegestütz"
+   ],
+   "geraet": "koerper",
+   "schritt_kg": 0,
+   "muskeln": {
+    "haupt": [
+     "brust",
+     "schulter_vorn"
+    ],
+    "neben": [
+     "trizeps",
+     "bauch"
+    ]
+   },
+   "tipps": [
+    "Körper bildet eine Linie von Kopf bis Ferse, Bauch und Po anspannen.",
+    "Hände etwas weiter als schulterbreit, Ellbogen etwa 45 Grad vom Körper.",
+    "Brust bis knapp über den Boden senken."
+   ],
+   "fehler": [
+    "Hüfte hängt durch.",
+    "Po zu hoch.",
+    "Nur halb nach unten gehen."
+   ]
+  },
+  "Schulterdrücken Kurzhantel": {
+   "muskelgruppe": "Schultern",
+   "synonyme": [
+    "Shoulder Press",
+    "Schulterdrücken"
+   ],
+   "geraet": "kurzhantel",
+   "schritt_kg": 2,
+   "muskeln": {
+    "haupt": [
+     "schulter_vorn"
+    ],
+    "neben": [
+     "trizeps",
+     "schulter_seite"
+    ]
+   },
+   "tipps": [
+    "Rumpf anspannen, kein Hohlkreuz.",
+    "Unterarme stehen senkrecht unter dem Gewicht.",
+    "Ganz nach oben drücken, kontrolliert bis etwa Kinnhöhe senken."
+   ],
+   "fehler": [
+    "Ins Hohlkreuz ausweichen.",
+    "Nur das obere Drittel der Bewegung machen.",
+    "Ellbogen weit hinter den Körper ziehen."
+   ]
+  },
+  "Schulterpresse": {
+   "muskelgruppe": "Schultern",
+   "synonyme": [
+    "Schulterdrücken Maschine",
+    "Shoulder Press Maschine"
+   ],
+   "geraet": "maschine",
+   "schritt_kg": 7,
+   "muskeln": {
+    "haupt": [
+     "schulter_vorn"
+    ],
+    "neben": [
+     "trizeps",
+     "schulter_seite"
+    ]
+   },
+   "tipps": [
+    "Sitz so einstellen, dass die Griffe etwa auf Schulterhöhe starten.",
+    "Rücken am Polster, kein Hohlkreuz.",
+    "Fast ganz strecken, langsam zurück."
+   ],
+   "fehler": [
+    "Ins Hohlkreuz ausweichen.",
+    "Nur das obere Stück der Bewegung machen.",
+    "Gewichte unten absetzen."
+   ]
+  },
+  "Seitheben Kabel": {
+   "muskelgruppe": "Schultern",
+   "synonyme": [],
+   "geraet": "kabel",
+   "schritt_kg": 2.25,
+   "muskeln": {
+    "haupt": [
+     "schulter_seite"
+    ],
+    "neben": [
+     "schulter_vorn"
+    ]
+   },
+   "tipps": [
+    "Seitlich zum Turm stehen, das Kabel läuft vor oder hinter dem Körper.",
+    "Arm leicht gebeugt bis etwa Schulterhöhe heben.",
+    "Langsam zurück, die Spannung bleibt auch unten."
+   ],
+   "fehler": [
+    "Schwung aus dem Oberkörper holen.",
+    "Schultern zu den Ohren hochziehen.",
+    "Zu schwer greifen und nur noch halb heben."
+   ]
+  },
+  "Reverse Butterfly": {
+   "muskelgruppe": "Schultern",
+   "synonyme": [
+    "Reverse Fly",
+    "Butterfly Reverse",
+    "Hintere Schulter"
+   ],
+   "geraet": "maschine",
+   "schritt_kg": 7,
+   "muskeln": {
+    "haupt": [
+     "schulter_hinten",
+     "oberer_ruecken"
+    ],
+    "neben": [],
+    "hinweis": "Die Rotatorenmanschette am Schulterblatt arbeitet als Hauptmuskel mit; in der Figur zählt sie zum oberen Rücken."
+   },
+   "tipps": [
+    "Sitz so einstellen, dass die Arme waagerecht stehen.",
+    "Brust am Polster, Arme leicht gebeugt.",
+    "In weitem Bogen nach hinten führen, kurz halten, langsam zurück."
+   ],
+   "fehler": [
+    "Schultern hochziehen.",
+    "Mit Schwung arbeiten.",
+    "Arme stark beugen, dann wird es Rudern."
+   ]
+  },
+  "Face Pulls": {
+   "muskelgruppe": "Schultern",
+   "synonyme": [
+    "Facepull",
+    "Face Pull"
+   ],
+   "geraet": "kabel",
+   "schritt_kg": 2.25,
+   "muskeln": {
+    "haupt": [
+     "schulter_hinten",
+     "oberer_ruecken"
+    ],
+    "neben": [
+     "schulter_seite"
+    ],
+    "hinweis": "Die Rotatorenmanschette am Schulterblatt arbeitet als Hauptmuskel mit; in der Figur zählt sie zum oberen Rücken."
+   },
+   "tipps": [
+    "Seil etwa auf Augenhöhe einhängen.",
+    "Zum Gesicht ziehen, die Ellbogen hoch und weit nach außen.",
+    "Am Ende die Hände nach hinten drehen, kurz halten."
+   ],
+   "fehler": [
+    "Zu schwer: Der Oberkörper lehnt sich zurück.",
+    "Ellbogen fallen nach unten.",
+    "Ohne Halt am Ende zurückschnellen lassen."
+   ]
+  },
+  "Trizeps Überkopf Kabel": {
+   "muskelgruppe": "Arme",
+   "synonyme": [
+    "Overhead Extension"
+   ],
+   "geraet": "kabel",
+   "schritt_kg": 2.25,
+   "muskeln": {
+    "haupt": [
+     "trizeps"
+    ],
+    "neben": []
+   },
+   "tipps": [
+    "Mit dem Rücken zum Turm, leichter Ausfallschritt, Rumpf anspannen.",
+    "Ellbogen zeigen nach vorn und bleiben stehen.",
+    "Hinter dem Kopf tief beugen, dann ganz strecken."
+   ],
+   "fehler": [
+    "Ellbogen wandern weit nach außen.",
+    "Ins Hohlkreuz ausweichen.",
+    "Oberarme bewegen sich mit."
+   ]
+  },
+  "Trizepsmaschine": {
+   "muskelgruppe": "Arme",
+   "synonyme": [
+    "Dip-Maschine sitzend"
+   ],
+   "geraet": "maschine",
+   "schritt_kg": 7,
+   "muskeln": {
+    "haupt": [
+     "trizeps"
+    ],
+    "neben": [
+     "brust",
+     "schulter_vorn"
+    ]
+   },
+   "tipps": [
+    "Gurt oder Polster fest einstellen, damit der Körper unten bleibt.",
+    "Ellbogen nah am Körper, Schultern unten.",
+    "Ganz durchstrecken, langsam zurück."
+   ],
+   "fehler": [
+    "Schultern hochziehen.",
+    "Oberkörper weit nach vorn lehnen und das Körpergewicht nutzen.",
+    "Gewichte hinten absetzen."
+   ]
+  },
+  "Kurzhantel-Curls": {
+   "muskelgruppe": "Arme",
+   "synonyme": [
+    "Bizeps Curls Kurzhantel",
+    "Kurzhantel Bizeps Curls",
+    "Dumbbell Curl",
+    "Bizepscurls"
+   ],
+   "geraet": "kurzhantel",
+   "schritt_kg": 1,
+   "muskeln": {
+    "haupt": [
+     "bizeps"
+    ],
+    "neben": [
+     "armbeuger",
+     "unterarme"
+    ]
+   },
+   "tipps": [
+    "Ellbogen bleiben dicht am Körper und wandern nicht nach vorn.",
+    "Oberkörper ruhig halten, kein Schwung aus dem Rücken.",
+    "Langsam ablassen und unten fast ganz strecken."
+   ],
+   "fehler": [
+    "Gewicht mit Schwung aus Hüfte und Rücken hochreißen.",
+    "Ellbogen nach vorn schieben, dann übernimmt die Schulter.",
+    "Nur die halbe Bewegung machen."
+   ]
+  },
+  "Hammer-Curls": {
+   "muskelgruppe": "Arme",
+   "synonyme": [
+    "Hammercurls"
+   ],
+   "geraet": "kurzhantel",
+   "schritt_kg": 1,
+   "muskeln": {
+    "haupt": [
+     "bizeps",
+     "armbeuger"
+    ],
+    "neben": [
+     "unterarme"
+    ]
+   },
+   "tipps": [
+    "Daumen zeigen die ganze Zeit nach oben.",
+    "Ellbogen bleiben dicht am Körper und wandern nicht nach vorn.",
+    "Langsam ablassen und unten fast ganz strecken."
+   ],
+   "fehler": [
+    "Gewicht mit Schwung aus Hüfte und Rücken hochreißen.",
+    "Ellbogen nach vorn schieben, dann übernimmt die Schulter.",
+    "Handgelenke abknicken."
+   ]
+  },
+  "Langhantel-Curls": {
+   "muskelgruppe": "Arme",
+   "synonyme": [
+    "Bizeps Curls Langhantel",
+    "Barbell Curl",
+    "SZ-Curls",
+    "SZ Curls"
+   ],
+   "geraet": "langhantel",
+   "schritt_kg": 2.5,
+   "muskeln": {
+    "haupt": [
+     "bizeps"
+    ],
+    "neben": [
+     "armbeuger",
+     "unterarme"
+    ]
+   },
+   "tipps": [
+    "Etwa schulterbreit greifen, Ellbogen bleiben am Körper.",
+    "Oberkörper ruhig halten, kein Schwung aus dem Rücken.",
+    "Langsam ablassen und unten fast ganz strecken."
+   ],
+   "fehler": [
+    "Gewicht mit Schwung aus Hüfte und Rücken hochreißen.",
+    "Ellbogen nach vorn schieben, dann übernimmt die Schulter.",
+    "Nur die halbe Bewegung machen."
+   ]
+  },
+  "Kabel-Curls": {
+   "muskelgruppe": "Arme",
+   "synonyme": [
+    "Bizeps Kabel",
+    "Cable Curl"
+   ],
+   "geraet": "kabel",
+   "schritt_kg": 2.25,
+   "muskeln": {
+    "haupt": [
+     "bizeps"
+    ],
+    "neben": [
+     "armbeuger",
+     "unterarme"
+    ]
+   },
+   "tipps": [
+    "Einen kleinen Schritt vom Turm weg, Ellbogen am Körper.",
+    "Oberkörper ruhig halten, kein Schwung aus dem Rücken.",
+    "Oben kurz halten, langsam zurück: Am Kabel bleibt die Spannung auch unten."
+   ],
+   "fehler": [
+    "Gewicht mit Schwung aus Hüfte und Rücken hochreißen.",
+    "Ellbogen nach vorn schieben, dann übernimmt die Schulter.",
+    "Nur die halbe Bewegung machen."
+   ]
+  },
+  "Bizepsmaschine": {
+   "muskelgruppe": "Arme",
+   "synonyme": [
+    "Preacher Curl Maschine",
+    "Scottcurl Maschine"
+   ],
+   "geraet": "maschine",
+   "schritt_kg": 7,
+   "muskeln": {
+    "haupt": [
+     "bizeps"
+    ],
+    "neben": [
+     "armbeuger",
+     "unterarme"
+    ]
+   },
+   "tipps": [
+    "Sitz so einstellen, dass die Oberarme ganz auf dem Polster liegen.",
+    "Ellbogen auf Höhe der Drehachse.",
+    "Unten fast ganz strecken, oben kurz halten."
+   ],
+   "fehler": [
+    "Ellbogen heben vom Polster ab.",
+    "Po hebt ab und der Körper hilft mit.",
+    "Unten hart in die Streckung fallen lassen."
+   ]
+  },
+  "Latziehen eng": {
+   "muskelgruppe": "Rücken",
+   "synonyme": [
+    "Latzug eng",
+    "Latziehen Untergriff"
+   ],
+   "geraet": "kabel",
+   "schritt_kg": 7,
+   "muskeln": {
+    "haupt": [
+     "lat"
+    ],
+    "neben": [
+     "bizeps",
+     "armbeuger",
+     "schulter_hinten",
+     "unterarme",
+     "oberer_ruecken"
+    ]
+   },
+   "tipps": [
+    "Oberschenkel fest unter das Polster, Brust raus.",
+    "Griff zur oberen Brust ziehen, Ellbogen dicht am Körper nach unten.",
+    "Langsam bis in den gestreckten Arm zurück."
+   ],
+   "fehler": [
+    "Mit dem Oberkörper schwingen.",
+    "Nur aus den Armen ziehen, Schultern bleiben oben.",
+    "Oben nicht ganz strecken."
+   ]
+  },
+  "Rudermaschine": {
+   "muskelgruppe": "Rücken",
+   "synonyme": [
+    "Rudern Maschine",
+    "Row Maschine"
+   ],
+   "geraet": "maschine",
+   "schritt_kg": 7,
+   "muskeln": {
+    "haupt": [
+     "lat",
+     "oberer_ruecken",
+     "schulter_hinten"
+    ],
+    "neben": [
+     "bizeps",
+     "armbeuger",
+     "unterarme"
+    ]
+   },
+   "tipps": [
+    "Brustpolster so einstellen, dass die Arme vorn gerade gestreckt sind.",
+    "Brust bleibt am Polster.",
+    "Schulterblätter zusammenziehen, Ellbogen nach hinten, langsam zurück."
+   ],
+   "fehler": [
+    "Brust löst sich vom Polster und der Oberkörper hilft mit.",
+    "Schultern hochziehen.",
+    "Vorn nicht ganz strecken."
+   ]
+  },
+  "Langhantelrudern": {
+   "muskelgruppe": "Rücken",
+   "synonyme": [
+    "Bent Over Row",
+    "Vorgebeugtes Rudern"
+   ],
+   "geraet": "langhantel",
+   "schritt_kg": 2.5,
+   "muskeln": {
+    "haupt": [
+     "lat",
+     "oberer_ruecken",
+     "schulter_hinten"
+    ],
+    "neben": [
+     "bizeps",
+     "armbeuger",
+     "unterer_ruecken",
+     "unterarme"
+    ]
+   },
+   "tipps": [
+    "Hüfte nach hinten, Oberkörper weit vorgebeugt, Rücken gerade.",
+    "Stange zum Bauch ziehen, Ellbogen nah am Körper.",
+    "Oberkörper bleibt ruhig, langsam ablassen."
+   ],
+   "fehler": [
+    "Runder Rücken.",
+    "Oberkörper richtet sich bei jeder Wiederholung auf.",
+    "Mit Schwung reißen."
+   ]
+  },
+  "Kurzhantelrudern": {
+   "muskelgruppe": "Rücken",
+   "synonyme": [
+    "Einarmiges Rudern",
+    "Dumbbell Row"
+   ],
+   "geraet": "kurzhantel",
+   "schritt_kg": 2,
+   "muskeln": {
+    "haupt": [
+     "lat",
+     "oberer_ruecken",
+     "schulter_hinten"
+    ],
+    "neben": [
+     "bizeps",
+     "armbeuger",
+     "unterarme"
+    ]
+   },
+   "tipps": [
+    "Hand und Knie auf die Bank stützen, Rücken gerade und waagerecht.",
+    "Hantel zur Hüfte ziehen, Ellbogen nah am Körper.",
+    "Unten ganz strecken, die Schulter darf nach vorn gleiten."
+   ],
+   "fehler": [
+    "Oberkörper dreht sich mit auf.",
+    "Hantel mit Schwung hochreißen.",
+    "Zur Schulter ziehen statt zur Hüfte."
+   ]
+  },
+  "T-Bar-Rudern": {
+   "muskelgruppe": "Rücken",
+   "synonyme": [
+    "T-Bar Row"
+   ],
+   "geraet": "langhantel",
+   "schritt_kg": 2.5,
+   "muskeln": {
+    "haupt": [
+     "lat",
+     "oberer_ruecken",
+     "schulter_hinten"
+    ],
+    "neben": [
+     "bizeps",
+     "armbeuger",
+     "unterer_ruecken",
+     "unterarme"
+    ]
+   },
+   "tipps": [
+    "Hüfte nach hinten, Rücken gerade, Brust raus.",
+    "Griff zum Bauch ziehen, Schulterblätter zusammen.",
+    "Langsam ablassen, Oberkörper bleibt ruhig."
+   ],
+   "fehler": [
+    "Runder Rücken.",
+    "Mit dem Oberkörper hochwippen.",
+    "Zu schwer: nur noch kurze Züge."
+   ]
+  },
+  "Rückenstrecker": {
+   "muskelgruppe": "Rücken",
+   "synonyme": [
+    "Hyperextensions",
+    "Rückenstrecken"
+   ],
+   "geraet": "koerper",
+   "schritt_kg": 0,
+   "muskeln": {
+    "haupt": [
+     "gesaess",
+     "unterer_ruecken"
+    ],
+    "neben": [
+     "beinbeuger"
+    ]
+   },
+   "tipps": [
+    "Polster unter die Hüftknochen, die Hüfte bleibt beweglich.",
+    "Mit geradem Rücken vorbeugen, dann bis zur geraden Linie aufrichten.",
+    "Oben Po anspannen, kurz halten."
+   ],
+   "fehler": [
+    "Oben ins Hohlkreuz überstrecken.",
+    "Mit Schwung hochschnellen.",
+    "Polster zu hoch: Die Hüfte kann nicht beugen."
+   ]
+  },
+  "Überzüge am Kabel": {
+   "muskelgruppe": "Rücken",
+   "synonyme": [
+    "Lat Pullover Kabel",
+    "Straight Arm Pulldown"
+   ],
+   "geraet": "kabel",
+   "schritt_kg": 2.25,
+   "muskeln": {
+    "haupt": [
+     "lat"
+    ],
+    "neben": [
+     "schulter_hinten",
+     "oberer_ruecken"
+    ]
+   },
+   "tipps": [
+    "Oberkörper leicht nach vorn, Arme fast gestreckt und in dieser Stellung lassen.",
+    "Stange in einem Bogen zu den Oberschenkeln ziehen.",
+    "Langsam zurück, bis der breite Rückenmuskel gedehnt ist."
+   ],
+   "fehler": [
+    "Arme beugen, dann wird es Trizepsdrücken.",
+    "Oberkörper bei jeder Wiederholung mitwippen.",
+    "Zu schwer greifen."
+   ]
+  },
+  "Bulgarian Split Squats": {
+   "muskelgruppe": "Beine",
+   "synonyme": [
+    "Split Squats"
+   ],
+   "geraet": "kurzhantel",
+   "schritt_kg": 2.5,
+   "muskeln": {
+    "haupt": [
+     "quadrizeps",
+     "gesaess",
+     "adduktoren"
+    ],
+    "neben": []
+   },
+   "tipps": [
+    "Hinterer Fuß liegt locker auf der Bank, das Gewicht ist auf dem vorderen Bein.",
+    "Abstand so wählen, dass die vordere Ferse unten bleibt.",
+    "Senkrecht senken, über die vordere Ferse hochdrücken."
+   ],
+   "fehler": [
+    "Mit dem hinteren Bein abdrücken.",
+    "Vorderes Knie fällt nach innen.",
+    "Zu nah an der Bank stehen."
+   ]
+  },
+  "Abduktoren": {
+   "muskelgruppe": "Beine",
+   "synonyme": [
+    "Abduktion",
+    "Abduktorenmaschine"
+   ],
+   "geraet": "maschine",
+   "schritt_kg": 7,
+   "muskeln": {
+    "haupt": [
+     "gesaess"
+    ],
+    "neben": [],
+    "hinweis": "Trainiert die Abduktoren außen an der Hüfte; in der Figur zählen sie zum Po."
+   },
+   "tipps": [
+    "Rücken am Polster, aufrecht sitzen.",
+    "Beine kontrolliert nach außen drücken, außen kurz halten.",
+    "Langsam zurück, Gewichte nicht absetzen."
+   ],
+   "fehler": [
+    "Mit Schwung aufreißen.",
+    "Oberkörper weit vorlehnen, um mehr Gewicht zu schaffen.",
+    "Gewichte zurückfallen lassen."
+   ]
+  },
+  "Adduktoren": {
+   "muskelgruppe": "Beine",
+   "synonyme": [
+    "Adduktion",
+    "Adduktorenmaschine"
+   ],
+   "geraet": "maschine",
+   "schritt_kg": 7,
+   "muskeln": {
+    "haupt": [
+     "adduktoren"
+    ],
+    "neben": []
+   },
+   "tipps": [
+    "Startweite nur so groß wählen, dass die Dehnung angenehm bleibt.",
+    "Beine kontrolliert zusammenführen, innen kurz halten.",
+    "Langsam zurück."
+   ],
+   "fehler": [
+    "Zu weite Startstellung.",
+    "Mit Schwung zusammenschlagen.",
+    "Gewichte zurückfallen lassen."
+   ]
+  },
+  "Hip Thrust": {
+   "muskelgruppe": "Beine",
+   "synonyme": [
+    "Hüftheben",
+    "Glute Bridge"
+   ],
+   "geraet": "langhantel",
+   "schritt_kg": 5,
+   "muskeln": {
+    "haupt": [
+     "gesaess"
+    ],
+    "neben": [
+     "adduktoren",
+     "quadrizeps"
+    ]
+   },
+   "tipps": [
+    "Schulterblätter an der Bankkante, Füße so, dass die Schienbeine oben senkrecht stehen.",
+    "Kinn zur Brust, Rippen unten: Die Bewegung kommt aus der Hüfte.",
+    "Oben die Hüfte ganz strecken und den Po kurz fest anspannen."
+   ],
+   "fehler": [
+    "Oben ins Hohlkreuz überstrecken.",
+    "Füße zu weit vorn oder zu nah am Po.",
+    "Hüfte nicht ganz strecken."
+   ]
+  },
+  "Bauchmaschine": {
+   "muskelgruppe": "Bauch",
+   "synonyme": [
+    "Crunch-Maschine"
+   ],
+   "geraet": "maschine",
+   "schritt_kg": 7,
+   "muskeln": {
+    "haupt": [
+     "bauch"
+    ],
+    "neben": []
+   },
+   "tipps": [
+    "Sitz und Polster so einstellen, dass der Drehpunkt auf Höhe des unteren Brustkorbs liegt.",
+    "Oberkörper einrollen statt nach vorn kippen.",
+    "Vorn kurz halten, langsam zurück."
+   ],
+   "fehler": [
+    "Mit den Armen drücken.",
+    "Gewichte fallen lassen.",
+    "Zu schwer: Dann arbeiten Hüfte und Arme."
+   ]
+  },
+  "Plank": {
+   "muskelgruppe": "Bauch",
+   "synonyme": [
+    "Unterarmstütz"
+   ],
+   "geraet": "koerper",
+   "schritt_kg": 0,
+   "muskeln": {
+    "haupt": [
+     "bauch"
+    ],
+    "neben": [],
+    "hinweis": "Die Übung wird gehalten: Der Bauch arbeitet, ohne sich zu bewegen."
+   },
+   "tipps": [
+    "Ellbogen unter den Schultern, Körper bildet eine Linie.",
+    "Bauch und Po fest anspannen, Becken leicht einrollen.",
+    "Ruhig weiteratmen."
+   ],
+   "fehler": [
+    "Hüfte hängt durch.",
+    "Po zu hoch.",
+    "Kopf in den Nacken legen."
+   ]
+  },
+  "Dehnen": {
+   "muskelgruppe": "Beweglichkeit",
+   "synonyme": [
+    "Stretching"
+   ],
+   "geraet": "koerper",
+   "schritt_kg": 0,
+   "muskeln": {
+    "haupt": [],
+    "neben": []
+   },
+   "tipps": [
+    "Erst nach dem Aufwärmen oder nach dem Training dehnen.",
+    "Langsam in die Dehnung gehen und sie ruhig halten.",
+    "Ruhig weiteratmen."
+   ],
+   "fehler": [
+    "Wippen und federn.",
+    "Bis in den Schmerz dehnen."
+   ]
+  },
+  "Seitheben Maschine": {
+   "muskelgruppe": "Schultern",
+   "synonyme": [
+    "Seitenheben Maschine",
+    "Lateral Raise Maschine"
+   ],
+   "geraet": "maschine",
+   "schritt_kg": 2.5,
+   "muskeln": {
+    "haupt": [
+     "schulter_seite"
+    ],
+    "neben": [
+     "schulter_vorn"
+    ]
+   },
+   "tipps": [
+    "Sitz so einstellen, dass die Schulter auf Höhe der Drehachse liegt.",
+    "Mit den Ellbogen gegen die Polster drücken, bis etwa Schulterhöhe.",
+    "Langsam ablassen."
+   ],
+   "fehler": [
+    "Schultern zu den Ohren hochziehen.",
+    "Mit Schwung arbeiten.",
+    "Gewichte unten absetzen."
+   ]
+  },
+  "Schulterdrücken Langhantel": {
+   "muskelgruppe": "Schultern",
+   "synonyme": [
+    "Overhead Press Langhantel"
+   ],
+   "geraet": "langhantel",
+   "schritt_kg": 2.5,
+   "muskeln": {
+    "haupt": [
+     "schulter_vorn"
+    ],
+    "neben": [
+     "trizeps",
+     "schulter_seite"
+    ]
+   },
+   "tipps": [
+    "Rumpf und Po anspannen, kein Hohlkreuz.",
+    "Stange startet auf der oberen Brust, Unterarme senkrecht.",
+    "Dicht am Gesicht vorbei nach oben drücken, oben den Kopf unter die Stange schieben."
+   ],
+   "fehler": [
+    "Ins Hohlkreuz ausweichen.",
+    "Mit den Beinen Schwung holen.",
+    "Stange im Bogen weit vor dem Körper führen."
+   ]
+  },
+  "Laufband": {
+   "muskelgruppe": "Cardio",
+   "synonyme": [
+    "Laufen",
+    "Treadmill"
+   ],
+   "muskeln": {
+    "haupt": [],
+    "neben": [],
+    "hinweis": "Ausdauer: Beine und Herz-Kreislauf arbeiten; für die Erholungskarte der Muskeln zählt das Laufband nicht."
+   },
+   "tipps": [
+    "Aufrecht laufen, Blick nach vorn.",
+    "Kurze, schnelle Schritte; der Fuß setzt unter dem Körper auf.",
+    "Tempo und Steigung langsam steigern."
+   ],
+   "fehler": [
+    "Am Geländer festhalten.",
+    "Nach unten auf das Band schauen.",
+    "Zu große Schritte weit vor dem Körper."
+   ]
+  },
+  "Fliegende Kurzhantel": {
+   "muskelgruppe": "Brust",
+   "synonyme": [
+    "Fliegendekurzhantel",
+    "Kurzhantel Fliegende",
+    "Dumbbell Fly"
+   ],
+   "geraet": "kurzhantel",
+   "schritt_kg": 2,
+   "muskeln": {
+    "haupt": [
+     "brust"
+    ],
+    "neben": [
+     "schulter_vorn"
+    ]
+   },
+   "tipps": [
+    "Ellbogen leicht gebeugt und in dieser Stellung lassen.",
+    "In weitem Bogen senken, bis die Brust deutlich gedehnt ist.",
+    "Lieber leichter und sauber: die Übung braucht wenig Gewicht."
+   ],
+   "fehler": [
+    "Arme beim Hochführen beugen, dann wird es Bankdrücken.",
+    "Zu tief senken, die Schulter wird überdehnt.",
+    "Zu schwer greifen."
+   ]
+  },
+  "Dips sitzend": {
+   "muskelgruppe": "Arme",
+   "synonyme": [
+    "Dips sitzend eigengewicht",
+    "Bankdips"
+   ],
+   "geraet": "koerper",
+   "schritt_kg": 0,
+   "muskeln": {
+    "haupt": [
+     "trizeps"
+    ],
+    "neben": [
+     "brust",
+     "schulter_vorn"
+    ]
+   },
+   "tipps": [
+    "Hände schulterbreit auf die Bank, Finger nach vorn.",
+    "Rücken dicht an der Bank entlang senken.",
+    "Bis etwa 90 Grad im Ellbogen senken, dann strecken."
+   ],
+   "fehler": [
+    "Zu tief senken, das belastet die Schulter.",
+    "Schultern nach vorn kippen lassen.",
+    "Mit den Beinen hochdrücken."
+   ]
+  }
+ }
+}
